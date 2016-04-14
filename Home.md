@@ -13,3 +13,8 @@ Emphasis is laid on having one's own implementations rather than using libraries
 Refer to [this](https://www.scipy.org/install.html) link for installation guidelines for windows, mac and ubuntu.
 
 ##Folder structure 
+
+1. HW
+2. Data
+3. notebooks
+4. web_crawler
